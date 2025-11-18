@@ -1,0 +1,147 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+body {
+    background-color: #ffe6f2; /* soft pink background */
+    color: #ff66b3; /* strong pink text */
+}
+
+/* HEADER */
+header {
+    background-color: #ff99cc; /* light pink header */
+    width: 100%;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    color: #ffffff; /* white text */
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar a {
+    color: #ffffff; 
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #ff66b3; /* darker pink on hover */
+}
+
+/* section */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* image */
+.img {
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+    border: 3px solid #ff66b3; /* strong pink border */
+    border-radius: 20%;
+}
+
+/* heading boxes */
+.Anushka {
+    background-color: #ff66b3; /* pink */
+    color: #ffffff; /* white text */
+    font-size: 22px;
+    display: inline-block;
+    padding: 5px 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.daddy {
+    background-color: #ff66b3; /* pink */
+    color: #ffffff; /* white */
+    font-size: 22px;
+    display: inline-block;
+    padding: 5px 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* EDUCATION LIST */
+.education-list, section ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+    font-size: 18px;
+    color: #ff66b3; /* pink text */
+}
+
+/* project */
+.project-box {
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.project-box img {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #ff99cc; /* light pink border */
+}
+
+/* interests */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.int {
+    background-color: #ffffff; /* white card */
+    color: #ff66b3; /* pink text */
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 2px 2px 8px rgba(255, 105, 180, 0.3); /* soft pink shadow */
+    transition: transform 0.3s;
+}
+
+.int:hover {
+    transform: translateY(-5px);
+}
+
+.int i {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #ff66b3; /* pink icons */
+}
+.img {
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+    height: 250px; /* makes it square */
+    object-fit: cover; /* keeps the image looking good */
+    border: 3px solid #ff66b3; 
+    border-radius: 20%; 
+}
